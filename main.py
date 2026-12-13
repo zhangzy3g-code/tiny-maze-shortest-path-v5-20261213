@@ -1,7 +1,7 @@
 import sys, re, glob
-file = glob.glob('/input/*')[0]
-sys.stdout = open(file.replace('in', 'out'), 'w')
-for text in re.split('\d.*\n', open(file).read())[2:]:
+path = glob.glob('/input/*')[0]
+sys.stdout = open(path.replace('in', 'out'), 'w')
+for text in re.split('\d.*\n', open(path).read())[2:]:
   w = text.find('\n') + 1
   text += '#' * w
   dist = {text.find('S'): 0}
